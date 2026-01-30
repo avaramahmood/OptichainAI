@@ -1,5 +1,5 @@
 
-# OptiChain AI (Copy)
+# OptiChain AI
 
 A compact, full-stack prototype for inventory forecasting, probability-of-sell (ESR), allocation optimization, and what-if simulation — combining Python supply-chain engines with a TypeScript React frontend and GenAI-driven narratives.
 
@@ -119,4 +119,5 @@ This repository includes a `LICENSE` file. Review it for usage and distribution 
 ---
 
 Maintainer: The project is a work-in-progress prototype — issues and improvements welcome. ❤️
+
 
